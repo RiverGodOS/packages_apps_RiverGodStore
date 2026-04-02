@@ -1,0 +1,15 @@
+android_app {
+    name: "RiverGodStore",
+    srcs: ["src/**/*.java"],
+    resource_dirs: ["res"],
+    manifest: "AndroidManifest.xml",
+    sdk_version: "current",
+    certificate: "platform",
+    privileged: true,
+    product_specific: true,
+    overrides: ["FDroid"],
+    static_libs: [
+        "androidx.recyclerview_recyclerview",
+        "androidx.swiperefreshlayout_swiperefreshlayout",
+    ],
+}
